@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>AI Job Market — Heatmap (Average Salary USD)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <h1>Heatmap — Average Salary (USD) by Country × Experience Level</h1>
+  <div class="controls">
+    <label for="countryFilter">Show country:</label>
+    <select id="countryFilter"><option value="all">All countries</option></select>
+    <label for="colorScheme">Color scheme:</label>
+    <select id="colorScheme">
+      <option value="interpolateBlues">Blue</option>
+      <option value="interpolateViridis">Viridis</option>
+      <option value="interpolatePlasma">Plasma</option>
+    </select>
+  </div>
+  <div id="chart"></div>
+  <div id="legend"></div>
+  <p class="note">Data source: Global AI Job Market and Salary Trends 2025 (Kaggle). Aggregated by company_location and experience_level — average salary_usd.</p>
+</div>
+<script src="https://d3js.org/d3.v7.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
